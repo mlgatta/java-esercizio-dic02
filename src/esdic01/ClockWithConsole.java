@@ -5,7 +5,7 @@ public class ClockWithConsole {
 
 	public static void main(String[] args) {
 		
-		// D: dichiarazione variabili
+		// D: dichiarazione variabili 
 		int ore; // variabile di input per le ore
 		int minuti; // variabile di input per i minuti
 		String message = null; // variabile di output

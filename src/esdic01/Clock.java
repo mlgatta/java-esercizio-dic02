@@ -3,7 +3,7 @@ package esdic01;
 
 public class Clock {
 	
-	// D: dichiarazione variabili
+	// D: dichiarazione variabili 
 	public int ore; // variabile di input per le ore
 	public int minuti; // variabile di input per i minuti
 	public String message = null; // variabile di output

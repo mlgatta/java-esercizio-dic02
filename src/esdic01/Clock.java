@@ -4,22 +4,24 @@ package esdic01;
 public class Clock {
 	
 	// D: dichiarazione variabili
-	public double ora; // variabile di input
+	public int ore; // variabile di input per le ore
+	public int minuti; // variabile di input per i minuti
 	public String message = null; // variabile di output
 	
 	
 	// C: calcolo
 	public void displayPartOfDay() {
-		if (ora >= 6.00 && ora < 12.00) {
-			message = "In questo momento è mattina"; // se ora >= 6 && < 12.00, la console restituirà "mattina"
-		} else if (ora >= 12.00 && ora < 18.00) {
-			message = "In questo momento è pomeriggio"; // se ora >= 12 && < 18.00, la console restituirà "pomeriggio"
-		} else if (ora >= 18.00 && ora < 23.00) {
-			message = "In questo momento è sera"; // se ora >= 18.00 && < 23.00, la console restituirà "sera"
-		} else if ((ora >= 23.00 && ora < 24.00) || (ora >= 00.00 && ora < 6.00)) {
-			message = "In questo momento è notte"; // se ora >= 23.00 && < 24.00 || >= 00.00 && < 6.00, la console restituirà "notte"
+		
+		if (ore < 0 || ore > 23 || minuti < 0 || minuti > 59) {
+			message = "Orario non valido"; // se ore ha uno dei valori citati in una di queste condizioni, la console restituirà "Orario non valido"
+		} else if (ore >= 6 && ore < 12) {
+			message = "In questo momento è mattina"; // se ore >= 6 && < 12.00, la console restituirà "mattina"
+		} else if (ore >= 12 && ore < 18) {
+			message = "In questo momento è pomeriggio"; // se ore >= 12 && < 18.00, la console restituirà "pomeriggio"
+		} else if (ore >= 18 && ore < 23) {
+			message = "In questo momento è sera"; // se ore >= 18.00 && < 23.00, la console restituirà "sera"
 		} else {
-			message = "Orario non valido"; // se ora ha un valore diverso da quelli previsti in tutte le condizioni precedenti, la console restituirà "Orario non valido"
+			message = "In questo momento è notte"; // se ore ha un valore diverso da quelli previsti in tutte le condizioni precedenti, la console restituirà "notte"
 		}
 		
 		
